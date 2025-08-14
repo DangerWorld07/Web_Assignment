@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Page</title>
+    <style>
+        body {
+            background: #020024;
+            background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+        }
+
+        .Music {
+            text-align: center;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .travel-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .place {
+            background-color: linen;
+            border-radius: 10px;
+            padding: 15px;
+            width: 220px;
+            text-align: center;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .place img {
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+            transition: transform 0.4s ease;
+        }
+
+        .place:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .place img:hover {
+            transform: scale(1.05) rotate(1deg);
+        }
+
+        ol {
+            padding-left: 20px;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        ul {
+            text-align: left;
+            margin-top: 10px;
+        }
+
+        table {
+            margin: 40px auto;
+            border-collapse: collapse;
+            width: 80%;
+            background-image: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #444;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, rgba(0, 0, 0, 0.15) 100%), radial-gradient(at top center, rgba(255, 255, 255, 0.40) 0%, rgba(0, 0, 0, 0.40) 120%) #989898;
+            background-blend-mode: multiply, multiply;
+            font-size: 18px;
+        }
+
+        tr:nth-child(even) {
+            background-image: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My Travel List</h1>
+    <center>
+        <h2>Music</h2>
+    </center>
+    <div class="Music">
+        <iframe src="https://open.spotify.com/embed/track/3qhlB30KknSejmIvZZLjOD?utm_source=generator" width="100%"
+            height="380" frameborder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    </div>
+
+    <div class="travel-list">
+        <div class="place">
+            <ol start="1">
+                <li>Japan</li>
+            </ol>
+            <img src="./Mount-Fuji.jpg" alt="Mount Fuji">
+            <ul>
+                <li>Mount Fuji</li>
+                <li>Located in Japan</li>
+                <li>Climb to the summit</li>
+                <li>Watch the sunrise</li>
+                <li>Visit nearby hot springs</li>
+            </ul>
+        </div>
+
+        <div class="place">
+            <ol start="2">
+                <li>Paris</li>
+            </ol>
+            <img src="./Eiffel.jpg" alt="Eiffel Tower">
+            <ul>
+                <li>Eiffel Tower</li>
+                <li>Located in Paris, France</li>
+                <li>Take elevator to the top</li>
+                <li>Enjoy a picnic at Champ de Mars</li>
+                <li>Watch the tower light show</li>
+            </ul>
+        </div>
+
+        <div class="place">
+            <ol start="3">
+                <li>New York</li>
+            </ol>
+            <img src="./Statue-of-liberty.jpg" alt="Statue of Liberty">
+            <ul>
+                <li>Statue of Liberty</li>
+                <li>Located in New York, USA</li>
+                <li>Take the ferry to Liberty Island</li>
+                <li>Climb to the crown</li>
+                <li>Explore Ellis Island Museum</li>
+            </ul>
+        </div>
+
+        <div class="place">
+            <ol start="4">
+                <li>Dubai</li>
+            </ol>
+            <img src="./Burj_Khalifa_Tower.jpg" alt="Burj Khalifa">
+            <ul>
+                <li>Burj Khalifa</li>
+                <li>Located in Dubai</li>
+                <li>Go to the observation deck</li>
+                <li>Dine at At.mosphere restaurant</li>
+                <li>Watch Dubai Fountain show</li>
+            </ul>
+        </div>
+
+        <div class="place">
+            <ol start="5">
+                <li>Rome</li>
+            </ol>
+            <img src="./Colosseum.jpg" alt="Colosseum">
+            <ul>
+                <li>Colosseum</li>
+                <li>Located in Rome, Italy</li>
+                <li>Take a guided tour</li>
+                <li>Explore underground chambers</li>
+                <li>Visit Roman Forum nearby</li>
+            </ul>
+        </div>
+    </div>
+    <table>
+        <tr>
+            <th>Place</th>
+            <th>Best Time to Visit</th>
+            <th>Budget</th>
+            <th>Rating</th>
+        </tr>
+        <tr>
+            <td>Mount Fuji</td>
+            <td>July - September</td>
+            <td>$1500</td>
+            <td>4.5/5</td>
+        </tr>
+        <tr>
+            <td>Eiffel Tower</td>
+            <td>April - June</td>
+            <td>$2000</td>
+            <td>5/5</td>
+        </tr>
+    </table>
+    <div
+        style="margin:40px auto; width:80%; background-image: linear-gradient(to top, #1e3c72 0%, #1e3c72 1%, #2a5298 100%);; padding:20px; border-radius:10px;">
+        <h2 style="text-align:center;">Plan Your Trip</h2>
+        <form style="display:flex; flex-direction:column; gap:15px; max-width:400px; margin:auto;">
+
+            <label for="season">Preferred Travel Season:</label>
+            <select id="season" name="season" required>
+                <option value="">-- Select Season --</option>
+                <option value="spring">Spring</option>
+                <option value="summer">Summer</option>
+                <option value="autumn">Autumn</option>
+                <option value="winter">Winter</option>
+            </select>
+
+            <label for="trip-date">Planned Trip Date:</label>
+            <input type="date" id="trip-date" name="trip-date" required>
+
+            <label for="budget">Budget Preference ($500 - $5000):</label>
+            <input type="range" id="budget" name="budget" min="500" max="5000" step="100">
+
+            <button type="submit"
+                style="padding:10px; background-color:#deb887; border:none; border-radius:5px; cursor:pointer;">
+                Submit
+            </button>
+        </form>
+    </div>
+
+    <h2 style="text-align:center;">My Favorite Destination</h2>
+    <div style="text-align:center;">
+        <img src="./Mount-Fuji.jpg" draggable="true" alt="Mount Fuji" width="200"
+            style="margin:10px; border-radius:10px;">
+        <img src="./Colosseum.jpg" draggable="true" alt="Eiffel Tower" width="200"
+            style="margin:10px; border-radius:10px;">
+        <img src="./Burj_Khalifa_Tower.jpg" draggable="true" alt="Statue of Liberty" width="200"
+            style="margin:10px; border-radius:10px;">
+    </div>
+
+    <div
+        style="border: 2px dashed #000; padding: 20px; text-align: center; margin:30px auto; width:60%; border-radius:10px; background-color:linen;">
+        Drop your favorite destination image here!
+    </div>
+    <div style="text-align:center; margin-top:40px;">
+        <h2>My Travel Video</h2>
+
+        <video width="640" height="360" controls>
+            <source src="./videoplayback.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <p>Explore the world with this inspiring travel video!</p>
+    </div>
+    <footer
+        style="background-image: linear-gradient(-225deg, #FFFEFF 0%, #D7FFFE 100%); padding:20px; text-align:center; margin-top:40px;">
+        <p>My Travel Adventures.</p>
+        <p>
+            <a href="https://facebook.com" target="_blank">Facebook</a> |
+            <a href="https://instagram.com" target="_blank">Instagram</a> |
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+        </p>
+        <p>I Designed for travel lovers around the world.</p>
+    </footer>
+
+</body>
+
+</html>
